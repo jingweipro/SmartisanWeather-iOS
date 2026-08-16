@@ -1,0 +1,32 @@
+# 锤子天气 iOS 复刻
+
+这是 `SmartisanWeather-Revived` 的原生 iPhone 移植工程，面向个人自用测试。工程使用 SwiftUI、Core Location 与 URLSession 重建 Android 版的数据链路和主要交互，并复用原项目恢复的 Smartisan 位图资源。
+
+## 已实现
+
+- 小米天气 `wtr-v3` 实时天气、逐小时与最多 15 天预报
+- 中国 `weathercn:` 与全球 `accu:` 城市搜索
+- Core Location 定位与天气城市反查
+- 多城市横向分页、城市添加/删除/排序
+- 60pt 换页槽、边界阻尼、速度判定与五次方缓出手感
+- 本地城市、温标和天气缓存
+- 1400ms 逐帧温度滚动、C/F 300ms 回弹、未变化温度三段抖动
+- 完整深色模式与按晴/雨/雪/雾/霾/沙尘切换的主题背景
+- 空气质量、天气预警和详情指标
+- Smartisan 原版温度数字、天气图标、顶部卡片和预报卡片资源
+- WidgetKit 小号/中号桌面小组件，可分别配置城市和温标，每 30 分钟更新
+
+## 构建与安装
+
+1. 用 Xcode 26.2 或更高版本打开 `SmartisanWeatheriOS.xcodeproj`。
+2. 在 Xcode 的 Settings > Accounts 登录 Apple ID。
+3. 连接并解锁 iPhone，在工程 target 的 Signing & Capabilities 中选择自己的 Team。
+4. 选择 iPhone 作为运行目标，点击 Run。
+
+工程最低支持 iOS 17，Bundle ID 为 `com.jingweipro.SmartisanWeatheriOS`。如果该标识已被占用，把它改成自己独有的反向域名即可。
+
+自签 IPA 时应同时签名主应用和 `PlugIns/SmartisanWeatherWidget.appex`。主应用 ID 与小组件 ID 必须保持父子关系，例如 `com.example.Weather` 和 `com.example.Weather.Widget`。
+
+## 使用边界
+
+上游仓库没有附带开源许可证，原版 Smartisan 视觉素材的权利也归原权利人所有。本工程仅适合本地个人测试，不应直接公开分发或上架 App Store。
