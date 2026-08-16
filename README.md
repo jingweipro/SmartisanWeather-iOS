@@ -34,6 +34,13 @@
 
 ## 构建与安装
 
+### 已打包 IPA
+
+- [下载 SmartisanWeather-iOS-v0.2.0-complete.ipa](https://github.com/jingweipro/SmartisanWeather-iOS/releases/download/v0.2.0/SmartisanWeather-iOS-v0.2.0-complete.ipa)
+- [查看 v0.2.0 Release](https://github.com/jingweipro/SmartisanWeather-iOS/releases/tag/v0.2.0)
+
+这是用于个人自签的构建包，安装前请用自己的证书或自签工具重新签名；主 App 和 `SmartisanWeatherWidget.appex` 需要一起签名。SHA-256：`86a13c8de15358cc4a3a3e1f3c48f8841f53841cae6abf2384b7cf4b74b51d8e`。
+
 1. 用 Xcode 26.2 或更高版本打开 `SmartisanWeatheriOS.xcodeproj`。
 2. 在 Xcode 的 Settings > Accounts 登录 Apple ID。
 3. 连接并解锁 iPhone，在工程 target 的 Signing & Capabilities 中选择自己的 Team。
