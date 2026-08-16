@@ -4,6 +4,8 @@
 
 - [Mangi-11/SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived)
 
+特别感谢项目作者 [Mangi-11](https://github.com/Mangi-11)。本 iOS 复刻以该项目为基础参考，谨此致谢；本仓库并非上游项目的官方 iOS 版本，也不代表上游作者参与维护。
+
 本项目参考上游公开源码中的数据接口、布局、动效参数和交互行为。上游仓库未声明可供本项目重新许可的许可证；本项目不将上游代码或资料重新许可为 MIT。
 
 ## Smartisan 资源

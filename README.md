@@ -16,6 +16,22 @@
 - Smartisan 原版温度数字、天气图标、顶部卡片和预报卡片资源
 - WidgetKit 小号/中号桌面小组件，可分别配置城市和温标，每 30 分钟更新
 
+## 运行截图
+
+以下截图来自本项目在 iPhone 17 Pro Simulator 上的运行效果：
+
+| 浅色模式 | 深色模式 |
+| --- | --- |
+| ![浅色模式](SmartisanWeatheriOS/Docs/v0.2.0-light.png) | ![深色模式](SmartisanWeatheriOS/Docs/v0.2.0-dark.png) |
+
+![天气主界面](SmartisanWeatheriOS/Docs/iPhone-17-Pro-Simulator.png)
+
+## 致谢
+
+特别感谢 [Mangi-11](https://github.com/Mangi-11) 开源的
+[SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived)。
+本 iOS 复刻以该项目为重要参考，感谢原作者对 Smartisan 天气功能、交互和资源整理所做的工作。
+
 ## 构建与安装
 
 1. 用 Xcode 26.2 或更高版本打开 `SmartisanWeatheriOS.xcodeproj`。
@@ -29,4 +45,4 @@
 
 ## 使用边界
 
-上游仓库没有附带开源许可证，原版 Smartisan 视觉素材的权利也归原权利人所有。本工程仅适合本地个人测试，不应直接公开分发或上架 App Store。
+上游仓库没有附带开源许可证，原版 Smartisan 视觉素材的权利也归原权利人所有。本工程仅适合本地个人测试，不应直接公开分发或上架 App Store。致谢不代表上游作者对本 iOS 实现的共同维护或授权。
